@@ -3,9 +3,9 @@
 Designer in Bengaluru. I build AI design teams, and I design and ship tools with AI.
 
 - Founded and led AI design pod at POP by Razorpay
-- Guest faculty at NIFT, teaching AI design workflows to M.Des students
-- 8+ years in design. Co-founded Influx, designed at CoinDCX and CoinSwitch
-- I host tech design events
+- Guest faculty at NIFT BLR, teaching AI design workflows to M.Des students
+- 8+ years in design. Co-founded Influx, designed at CoinDCX, CoinSwitch and Pop by Razorpay
+- Hosted over 25+ tech design events globally
 
 **What's here:** tools I design and build with Claude, with the code public.
 
