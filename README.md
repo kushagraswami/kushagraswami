@@ -7,8 +7,8 @@ Designer in Bengaluru. I build AI design teams, and I design and ship tools with
 - 8+ years in design. Co-founded Influx, designed at CoinDCX and CoinSwitch
 - I host tech design events
 
-**What's here:** tools I design and build with Claude, with the code open.
+**What's here:** tools I design and build with Claude, with the code public.
 
 - **[ASCII Studio](https://github.com/kushagraswami/ascii-studio)** turns your pictures into moving ASCII art.
 
-**Find me:** [kushagraswami.com](https://kushagraswami.com) · [X](https://x.com/kushagra_swami1) · [LinkedIn](https://www.linkedin.com/in/kushagra-swami/) · [Email](mailto:kushagraswami95@gmail.com)
+**Find me:** [kushagraswami.com](https://kushagraswami.com) · [X](https://x.com/kushagra_swami1) · [LinkedIn](https://www.linkedin.com/in/kushagra-swami/)
