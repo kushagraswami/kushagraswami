@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Kushagra 👋
 
-<!--
-**kushagraswami/kushagraswami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Designer in Bengaluru. I build AI design teams, and I design and ship tools with AI.
 
-Here are some ideas to get you started:
+- Founded and led AI design pod at POP by Razorpay
+- Guest faculty at NIFT, teaching AI design workflows to M.Des students
+- 8+ years in design. Co-founded Influx, designed at CoinDCX and CoinSwitch
+- I host tech design events
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What's here:** tools I design and build with Claude, with the code open.
+
+- **[ASCII Studio](https://github.com/kushagraswami/ascii-studio)** turns your pictures into moving ASCII art.
+
+**Find me:** [kushagraswami.com](https://kushagraswami.com) · [X](https://x.com/kushagra_swami1) · [LinkedIn](https://www.linkedin.com/in/kushagra-swami/) · [Email](mailto:kushagraswami95@gmail.com)
